@@ -1,0 +1,16 @@
+.grid_container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 15rem;
+  height: 15rem;
+}
+
+.cards {
+  border: 1px solid black;
+  height: 2rem;
+  width: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
